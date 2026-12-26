@@ -1,0 +1,15 @@
+Schur root, diagonal bound, continuous comparison and parity verified
+coarse threshold quadratic and discriminant verified
+H interval 0 1 28 coefficients strictly positive, minimum 2
+H interval 4 32 28 coefficients strictly positive, minimum 8
+inner interval 1 2 sufficient expression 508063/1251222
+inner interval 2 4 sufficient expression 20822/20925
+positive shifted coefficient tests, degrees [6, 14, 7]
+five altered formulas or certificates rejected
+aspect comparison, tail coefficient and tightened Schur weights verified
+boundary witnesses tested by direct purity and Laplacian equations 2003
+positive m=64 margin over the continuous bound 994281538422703/6014849800042814763794129550
+rejected five changed witnesses
+central multiplicity and uniqueness on 116 integer grids
+120 exact mixed-deviation checks including both parity types
+aspect threshold strictly between 13 and 14
